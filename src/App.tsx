@@ -7,6 +7,7 @@ import { logo } from "./assets/encodedImages";
 
 
 const P_AUDIOVISUALES = [
+  { title: "Viaducto del Malleco | 1890", desc: "Una pequeña aproximación audiovisual a uno de los hitos de la ingeniería y el patrimonio ferroviario de Chile.\n\nA través de fotografías históricas, inteligencia artificial y experimentación audiovisual, reconstruimos parte de su proceso de construcción, imaginando cómo habría sido registrado por una cámara cinematográfica de la época.\n\nUn ejercicio creativo donde convergen memoria, patrimonio y tecnología.", tags: ["Patrimonio", "IA Creativa", "Audiovisual", "Memoria"], youtubeId: "FYUBLCJunC8" },
   { title: "Diseño visual para una marca deportiva outdoor", desc: "Movimiento, territorio y rendimiento en una misma identidad.", tags: ["Video"], youtubeId: "UEUQVg-ppYI" },
   { title: "Nuevo Video- Ejercicio Para Marcas", desc: "Nuevo video agregado.", tags: ["Video"], youtubeId: "861SstK8q9U" },
   { title: "Temporales Teatrales Puerto Montt 2026", desc: "SPOT OFICIAL 2026 TEMPORALES INTERNACIONALES DE PUERTO MONTT / CASA DEL ARTE DIEGO RIVERA", tags: ["Video"], youtubeId: "8KjyPN_Kl-A" },
@@ -23,6 +24,7 @@ const P_AUDIOVISUALES = [
 ];
 
 const P_TOUCHDESIGNER = [
+  { title: "Molten Rock", desc: "Visuales en tiempo real creados en TouchDesigner, que reaccionan al sonido de la piedra.", tags: ["TouchDesigner", "Tiempo Real", "Audiorreactivo"], youtubeId: "OHNNHgULUj8" },
   { title: "Bach · Vitrales", desc: "J.S. Bach · Fantasía BWV 572.\n\nVitrales de luz que reaccionan al órgano en vivo. Visuales en tiempo real creados en TouchDesigner para los Premios Avonni (TVN).", tags: ["TouchDesigner", "Tiempo Real", "Órgano en vivo", "Premios Avonni"], youtubeId: "UIHGezxJH4k" },
   { title: "Cisne Mercurio", desc: "Saint-Saëns · El Cisne.\n\nUn cisne de mercurio que responde al violín y al órgano. Visuales reactivos en tiempo real creados en TouchDesigner para los Premios Avonni (TVN).", tags: ["TouchDesigner", "Audiorreactivo", "Música en vivo", "Premios Avonni"], youtubeId: "jJ-ps2Vd0lw" },
   { title: "Carpintero", desc: "Aves del Sur de Chile · pieza 2.\n\nUn tronco escaneado con Gaussian Splatting que responde en tiempo real al canto del carpintero negro (rere).\n\nVisuales en TouchDesigner, música original.", tags: ["TouchDesigner", "Gaussian Splatting", "Audiorreactivo", "Aves del Sur"], youtubeId: "T3FcsGlxQ18" },
@@ -42,6 +44,8 @@ const P_STOPMOTION = [
 ];
 
 const P_ANIMACION = [
+  { title: "Corredor Biomecánico", desc: "Escena 3D creada en Blender.", tags: ["Blender", "3D", "Biomecánica"], youtubeId: "bRzK2FTeMBs" },
+  { title: "Osario de Cromo", desc: "Escena 3D creada en Blender.", tags: ["Blender", "3D"], youtubeId: "rbvLfZhcQYI" },
   { title: "Biomecánica 1", desc: "Un corredor biomecánico de metal y hueso, en la línea del universo visual de H.R. Giger.\n\nModelado y animado en Blender, con postproducción en After Effects.", tags: ["Blender", "After Effects", "3D", "Biomecánica"], youtubeId: "B474CWnZASs" },
   { title: "La Llamada De Las Araucarias", desc: "Otra pieza de animación creada bajo la excusa de grabar sintetizadores de la suite Arturia, con mucha influencia del trabajo de John Carpenter y también de Survive. Usé un Buchla, Juno 6, Minimoog y un Prophet5. 80s Sci-fi shit", tags: ["Animación", "Sci-Fi", "Sintetizadores"], youtubeId: "L5lRsdUDM6w" },
 ];
