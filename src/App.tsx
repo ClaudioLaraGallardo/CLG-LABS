@@ -56,6 +56,13 @@ const P_INVESTIGACION = [
 
 const P_INTERACTIVO = [
   {
+    title: "Bryophyta",
+    desc: "Una nave de musgo, cemento y cromo en un bosque imaginado, inspirado en el sur de Chile.\n\nSe recorre en 360° desde el navegador: el agua, los helechos, la terraza, el techo y el herbario donde la nave guarda sus musgos. Entre los helechos del techo duerme un monito del monte.\n\nBryophyta es el nombre científico de los musgos. Escenas hechas en Blender, recorrido en Three.js, con Claude como compañero de trabajo.",
+    tags: ["Blender", "Three.js", "360°", "Experiencia Web", "Sur de Chile"],
+    externalUrl: "https://bryophyta.vercel.app",
+    thumb: "/assets/images/bryophyta.jpg"
+  },
+  {
     title: "LO QUE QUEDA · 2036",
     desc: "¿Qué lugar estás dejando?\n\nInstalación interactiva en tiempo real. Te paras frente a un reflejo y tu cuerpo se vuelve un esqueleto de luz, rodeado de siete lugares de Pucón: el volcán Rukapillan, el lago Mallolafken, el río Trancura, el humedal, Huerquehue, Caburgua y Quelhue. Si sostienes la mano sobre uno, el año avanza a 2036 y el lugar llena la pantalla en relieve satelital, como podría estar si seguimos así. Con las dos manos arriba dibujas tus iniciales en el aire, y tu firma queda orbitando ese lugar para quien venga después.\n\nDesarrollada en TouchDesigner, con MediaPipe para leer el cuerpo sin sensores y datos abiertos: imágenes Sentinel-2, elevación real del terreno, especies amenazadas y alertas del volcán.\n\nNació de lo que vivió Pucón en 2026: un lago declarado zona saturada, ríos que obligaron a evacuar y un humedal bajo presión. Al salir, un QR entrega una guía con lo que podemos hacer hoy: lo-que-queda-2036.vercel.app",
     tags: ["TouchDesigner", "MediaPipe", "Instalación Interactiva", "Datos Satelitales", "Pucón"],
@@ -81,8 +88,14 @@ const LINEAS_INV = [
   "Inteligencia Artificial Generativa", "Naturaleza y territorio", "Bosques templados lluviosos", "Cultura del sur de Chile", "Micología", "Misticismo y ciencia ficción", "Cine experimental", "Stop motion digital", "Producción virtual", "Narrativas inmersivas", "Música y audiovisual", "Memoria y paisaje", "Futurismo ecológico", "Arte tecnocreativo"
 ];
 
+const NUEVO = {
+  title: "Bryophyta",
+  externalUrl: "https://bryophyta.vercel.app",
+  lead: "Una nave de musgo, cemento y cromo en un bosque imaginado, inspirado en el sur de Chile. Recórrelo en 360° y busca al monito del monte que duerme en el techo: la primera de las especies de la zona lacustre que irán llegando."
+};
+
 const DESTACADO = {
-  ...P_INTERACTIVO[0],
+  ...P_INTERACTIVO[1],
   lead: "¿Qué lugar estás dejando? Instalación interactiva en tiempo real, hecha en TouchDesigner: tu cuerpo se vuelve luz entre siete lugares de Pucón y, al tocar uno, lo ves como podría estar en 2036."
 };
 
@@ -309,25 +322,25 @@ export default function App() {
       </AnimatePresence>
 
       {/* Top Navbar */}
-      <nav className="flex justify-between items-center text-[10px] sm:text-xs font-semibold uppercase tracking-widest px-4 py-3 border-b border-grid sticky top-0 bg-[#E2DFD8] z-50">
-         <div className="flex gap-4 sm:gap-8 origin-left w-1/3">
+      <nav className="flex flex-wrap lg:flex-nowrap justify-between items-center gap-y-2 text-[10px] sm:text-xs font-semibold uppercase tracking-widest px-4 py-3 border-b border-grid sticky top-0 bg-[#E2DFD8] z-50">
+         <div className="flex gap-4 sm:gap-8 origin-left lg:w-1/3">
           <a href="#" className="hover:opacity-60 transition-opacity md:cursor-none">Inicio</a>
-          <a href="#proyectos" className="hover:opacity-60 transition-opacity hidden sm:block md:cursor-none">Archivo</a>
+          <a href="#proyectos" className="hover:opacity-60 transition-opacity md:cursor-none">Archivo</a>
           <a href="#declaracion" className="hover:opacity-60 transition-opacity hidden md:block md:cursor-none">Declaración</a>
         </div>
         
-        <div className="w-1/3 text-center font-display text-xl sm:text-2xl font-bold tracking-tighter whitespace-nowrap">
+        <div className="order-first lg:order-none w-full lg:w-1/3 text-center font-display text-xl sm:text-2xl font-bold tracking-tighter whitespace-nowrap">
           CLAUDIO LARA <span className="font-serif italic font-normal text-xl sm:text-2xl opacity-80">- CLG LABS</span>
         </div>
 
-        <div className="flex gap-4 sm:gap-8 origin-right w-1/3 justify-end items-center">
+        <div className="flex gap-4 sm:gap-8 origin-right lg:w-1/3 justify-end items-center">
           <a href="#investigacion" className="hover:opacity-60 transition-opacity hidden sm:block md:cursor-none">Investigación</a>
           <a href="#contacto" className="hover:opacity-60 transition-opacity md:cursor-none">Contacto</a>
           <span className="border border-grid px-2 py-0.5 rounded-full ml-2 sm:ml-4 flex items-center gap-1 font-mono md:cursor-none">ES <ArrowRight size={10} className="rotate-90"/></span>
         </div>
       </nav>
 
-      <main className="max-w-[1920px] mx-auto border-x border-grid relative flex flex-col selection:bg-[#111111] selection:text-[#E2DFD8]">
+      <main className="overflow-x-clip max-w-[1920px] mx-auto border-x border-grid relative flex flex-col selection:bg-[#111111] selection:text-[#E2DFD8]">
         
         {/* Info Bar 1 */}
         <div className="flex flex-col sm:flex-row justify-between text-[10px] font-mono font-medium uppercase tracking-widest px-4 py-2 border-b border-grid opacity-80 bg-[#E2DFD8]">
@@ -387,21 +400,53 @@ export default function App() {
           </div>
         </section>
 
+        {/* Nuevo: Bryophyta */}
+        <section className="bg-black p-0 border-b border-grid w-full">
+          <div
+            className="w-full relative overflow-hidden group cursor-pointer md:cursor-none bg-zinc-900 min-h-[640px] lg:min-h-[480px] lg:h-[85vh] outline-none focus-visible:ring-4 focus-visible:ring-inset focus-visible:ring-[#FF5A00]"
+            role="button"
+            tabIndex={0}
+            aria-label="Entrar a Bryophyta, recorrido en 360 grados"
+            onClick={() => handleOpenVideo(NUEVO)}
+            onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); handleOpenVideo(NUEVO); } }}
+          >
+            <video
+              src="/assets/video/bryophyta_portada.mp4"
+              poster="/assets/images/bryophyta_destacado.jpg"
+              autoPlay muted loop playsInline aria-hidden="true"
+              className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-[1.5s] ease-[cubic-bezier(0.16,1,0.3,1)]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black via-black/55 md:from-black/90 md:via-black/25 to-transparent pointer-events-none" />
+            <div className="absolute inset-0 p-8 md:p-12 lg:p-16 flex flex-col justify-end pointer-events-none text-[#E2DFD8]">
+              <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div className="flex flex-col items-start gap-3 max-w-2xl">
+                  <span className="font-mono font-semibold text-xs tracking-widest uppercase bg-[#FF5A00] text-[#111111] px-3 py-1">Nuevo</span>
+                  <h2 className="text-5xl md:text-7xl lg:text-8xl font-display font-medium uppercase tracking-tighter leading-none">{NUEVO.title}</h2>
+                  <p className="text-[#E2DFD8]/90 text-sm md:text-base mt-2">{NUEVO.lead}</p>
+                </div>
+                <span className="shrink-0 self-start md:self-auto inline-flex items-center gap-3 font-mono text-xs uppercase tracking-widest border border-[#E2DFD8]/60 px-5 py-4 backdrop-blur-md bg-black/30 group-hover:bg-[#E2DFD8] group-hover:text-[#111111] transition-colors duration-300">
+                  Entrar al bosque <ArrowUpRight size={16} />
+                </span>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* High-Impact Gallery - Sunderer Highlight */}
         <section className="bg-black p-0 border-b border-grid w-full">
           <div className="w-full flex h-auto lg:h-[75vh]">
             
             <motion.div 
-              className="flex-1 relative overflow-hidden group md:cursor-none bg-zinc-900 aspect-video lg:aspect-auto"
+              className="flex-1 relative overflow-hidden group md:cursor-none bg-zinc-900 min-h-[560px] lg:min-h-0"
               onClick={() => handleOpenVideo({ title: DESTACADO.title, url: DESTACADO.url })}
             >
-                <img src="/assets/images/lo_que_queda_2036_destacado.jpg" className="w-full h-full object-cover grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-[1.5s] ease-[cubic-bezier(0.16,1,0.3,1)]" alt="LO QUE QUEDA · 2036: visitante convertido en esqueleto de luz frente al reflejo" />
+                <img src="/assets/images/lo_que_queda_2036_destacado.jpg" className="absolute inset-0 w-full h-full object-cover grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-[1.5s] ease-[cubic-bezier(0.16,1,0.3,1)]" alt="LO QUE QUEDA · 2036: visitante convertido en esqueleto de luz frente al reflejo" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-90 group-hover:opacity-60 transition-opacity duration-700" />
                 
                 <div className="absolute inset-0 p-8 md:p-12 lg:p-16 flex flex-col justify-end pointer-events-none text-[#E2DFD8]">
                    <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
                      <div className="flex flex-col gap-3 max-w-2xl">
-                       <span className="font-mono text-xs md:text-sm tracking-widest text-[#E2DFD8]/60 uppercase">Único Destacado</span>
+                       <span className="font-mono text-xs md:text-sm tracking-widest text-[#E2DFD8]/60 uppercase">Destacado</span>
                        <h2 className="text-4xl md:text-6xl lg:text-7xl font-display font-medium uppercase tracking-tighter leading-none">
                          {DESTACADO.title}
                        </h2>
@@ -409,7 +454,7 @@ export default function App() {
                          {DESTACADO.lead}
                        </p>
                      </div>
-                     <div className="w-16 h-16 md:w-20 md:h-20 rounded-full border border-white/20 hidden md:flex items-center justify-center backdrop-blur-md opacity-60 group-hover:opacity-100 scale-90 group-hover:scale-100 transition-all duration-500 bg-white/10">
+                     <div className="shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-full border border-white/20 hidden md:flex items-center justify-center backdrop-blur-md opacity-60 group-hover:opacity-100 scale-90 group-hover:scale-100 transition-all duration-500 bg-white/10">
                         <Play fill="white" className="ml-1" size={28} />
                      </div>
                    </div>
