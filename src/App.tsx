@@ -24,6 +24,7 @@ const P_AUDIOVISUALES = [
 ];
 
 const P_TOUCHDESIGNER = [
+  { title: "Fluvial · Desde el Sur", desc: "Una pieza audiovisual en tiempo real donde la música y la imagen nacen juntas.\n\nToco en vivo con un MiniLab sobre una base grabada en Reaper, y cada nota viaja por MIDI hasta TouchDesigner, donde transforma materias digitales: cromo, mercurio y partículas. El pad hace respirar la luz, el bajo lanza llamaradas y el lead abre ondas.\n\nTres escenas que cambio desde los pads: Telaraña, una red de cromo líquido; Burbuja, una superficie de mercurio con micelios; y Nube, unas 345 mil partículas con un núcleo rojo encendido.", tags: ["TouchDesigner", "Tiempo Real", "MIDI", "Música en vivo"], youtubeId: "U59wBaHDprs" },
   { title: "Molten Rock", desc: "Visuales en tiempo real creados en TouchDesigner, que reaccionan al sonido de la piedra.", tags: ["TouchDesigner", "Tiempo Real", "Audiorreactivo"], youtubeId: "OHNNHgULUj8" },
   { title: "Bach · Vitrales", desc: "J.S. Bach · Fantasía BWV 572.\n\nVitrales de luz que reaccionan al órgano en vivo. Visuales en tiempo real creados en TouchDesigner para los Premios Avonni (TVN).", tags: ["TouchDesigner", "Tiempo Real", "Órgano en vivo", "Premios Avonni"], youtubeId: "UIHGezxJH4k" },
   { title: "Cisne Mercurio", desc: "Saint-Saëns · El Cisne.\n\nUn cisne de mercurio que responde al violín y al órgano. Visuales reactivos en tiempo real creados en TouchDesigner para los Premios Avonni (TVN).", tags: ["TouchDesigner", "Audiorreactivo", "Música en vivo", "Premios Avonni"], youtubeId: "jJ-ps2Vd0lw" },
