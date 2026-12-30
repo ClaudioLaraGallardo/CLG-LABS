@@ -23,8 +23,17 @@ const P_AUDIOVISUALES = [
   { title: "CRTQUIN", desc: "El video se desarrolló como una experiencia inmersiva en primera persona, articulando territorio y tecnología desde CRTIC Lab Pucón. 🗻\n\nEl proceso comenzó con la creación de prompts narrativos y visuales en ChatGPT 5.2, enfocados en el cruce entre el paisaje local (bosque y volcán) y capas digitales. Estos prompts fueron implementados en Runway (Image to Video), a partir de imágenes de referencia y un proceso reiterativo de ajustes para definir movimiento, ritmo y atmósfera.\n\nTodo el material visual fue generado mediante inteligencia artificial. La música es el único elemento no creado con IA, fue compuesta, grabada y mezclada íntegramente por @claudiolaragallardo, autor de toda la pieza.\n\nEl resultado es una obra que impregna territorialidad del sur de Chile en una experiencia tecnocreativa, integrando naturaleza, realidad virtual y experimentación de laboratorio.", tags: ["CRTIC", "Runway AI", "Inmersivo"], youtubeId: "IA5lCbnYhq8" },
 ];
 
+const LO_QUE_QUEDA = {
+  title: "LO QUE QUEDA · 2036",
+  desc: "¿Qué lugar estás dejando?\n\nInstalación interactiva en tiempo real. Te paras frente a un reflejo y tu cuerpo se vuelve un esqueleto de luz, rodeado de siete lugares de Pucón: el volcán Rukapillan, el lago Mallolafken, el río Trancura, el humedal, Huerquehue, Caburgua y Quelhue. Si sostienes la mano sobre uno, el año avanza a 2036 y el lugar llena la pantalla en relieve satelital, como podría estar si seguimos así. Con las dos manos arriba dibujas tus iniciales en el aire, y tu firma queda orbitando ese lugar para quien venga después.\n\nDesarrollada en TouchDesigner, con MediaPipe para leer el cuerpo sin sensores y datos abiertos: imágenes Sentinel-2, elevación real del terreno, especies amenazadas y alertas del volcán.\n\nNació de lo que vivió Pucón en 2026: un lago declarado zona saturada, ríos que obligaron a evacuar y un humedal bajo presión. Al salir, un QR entrega una guía con lo que podemos hacer hoy: lo-que-queda-2036.vercel.app",
+  tags: ["TouchDesigner", "MediaPipe", "Instalación Interactiva", "Datos Satelitales", "Pucón"],
+  url: "/assets/video/lo_que_queda_2036.mp4",
+  thumb: "/assets/images/lo_que_queda_2036.jpg"
+};
+
 const P_TOUCHDESIGNER = [
   { title: "Fluvial · Desde el Sur", desc: "Una pieza audiovisual en tiempo real donde la música y la imagen nacen juntas.\n\nToco en vivo con un MiniLab sobre una base grabada en Reaper, y cada nota viaja por MIDI hasta TouchDesigner, donde transforma materias digitales: cromo, mercurio y partículas. El pad hace respirar la luz, el bajo lanza llamaradas y el lead abre ondas.\n\nTres escenas que cambio desde los pads: Telaraña, una red de cromo líquido; Burbuja, una superficie de mercurio con micelios; y Nube, unas 345 mil partículas con un núcleo rojo encendido.", tags: ["TouchDesigner", "Tiempo Real", "MIDI", "Música en vivo"], youtubeId: "U59wBaHDprs" },
+  LO_QUE_QUEDA,
   { title: "Molten Rock", desc: "Visuales en tiempo real creados en TouchDesigner, que reaccionan al sonido de la piedra.", tags: ["TouchDesigner", "Tiempo Real", "Audiorreactivo"], youtubeId: "OHNNHgULUj8" },
   { title: "Bach · Vitrales", desc: "J.S. Bach · Fantasía BWV 572.\n\nVitrales de luz que reaccionan al órgano en vivo. Visuales en tiempo real creados en TouchDesigner para los Premios Avonni (TVN).", tags: ["TouchDesigner", "Tiempo Real", "Órgano en vivo", "Premios Avonni"], youtubeId: "UIHGezxJH4k" },
   { title: "Cisne Mercurio", desc: "Saint-Saëns · El Cisne.\n\nUn cisne de mercurio que responde al violín y al órgano. Visuales reactivos en tiempo real creados en TouchDesigner para los Premios Avonni (TVN).", tags: ["TouchDesigner", "Audiorreactivo", "Música en vivo", "Premios Avonni"], youtubeId: "jJ-ps2Vd0lw" },
@@ -64,13 +73,6 @@ const P_INTERACTIVO = [
     thumb: "/assets/images/bryophyta.jpg"
   },
   {
-    title: "LO QUE QUEDA · 2036",
-    desc: "¿Qué lugar estás dejando?\n\nInstalación interactiva en tiempo real. Te paras frente a un reflejo y tu cuerpo se vuelve un esqueleto de luz, rodeado de siete lugares de Pucón: el volcán Rukapillan, el lago Mallolafken, el río Trancura, el humedal, Huerquehue, Caburgua y Quelhue. Si sostienes la mano sobre uno, el año avanza a 2036 y el lugar llena la pantalla en relieve satelital, como podría estar si seguimos así. Con las dos manos arriba dibujas tus iniciales en el aire, y tu firma queda orbitando ese lugar para quien venga después.\n\nDesarrollada en TouchDesigner, con MediaPipe para leer el cuerpo sin sensores y datos abiertos: imágenes Sentinel-2, elevación real del terreno, especies amenazadas y alertas del volcán.\n\nNació de lo que vivió Pucón en 2026: un lago declarado zona saturada, ríos que obligaron a evacuar y un humedal bajo presión. Al salir, un QR entrega una guía con lo que podemos hacer hoy: lo-que-queda-2036.vercel.app",
-    tags: ["TouchDesigner", "MediaPipe", "Instalación Interactiva", "Datos Satelitales", "Pucón"],
-    url: "/assets/video/lo_que_queda_2036.mp4",
-    thumb: "/assets/images/lo_que_queda_2036.jpg"
-  },
-  {
     title: "Pucón en miniatura",
     desc: "Pucón cabe en tu mano.\n\nUn pequeño planeta 3D para recorrer la ciudad y sus alrededores: el volcán Rukapillan con su fumarola, el lago, la península, el río Trancura, los Ojos del Caburgua, Huerquehue y las Termas Geométricas. Las calles y la costa salen de datos reales de OpenStreetMap, y sobre ellas aparecen más de 50 lugares útiles —cafés, comida, bares, excursiones y servicios— con su dirección y cómo llegar.\n\nCada parada tiene una ficha con fotos e historia: la Casa Museo Padre Pancho, el Museo de la Pesca de los boteros, CIVUR 39° y la sede sur de CRTIC. Al caer la noche se encienden las ventanas y el cráter brilla rojo sobre la nieve.\n\nHecho en Three.js, con una estética orgánica de fibras y burbujas. Funciona en el navegador, en español e inglés. Inspirado en Turigoza, de Javier Balvín: pucon-3d.vercel.app",
     tags: ["Three.js", "WebGL", "Visualización 3D", "OpenStreetMap", "Pucón"],
@@ -96,13 +98,13 @@ const NUEVO = {
 };
 
 const DESTACADO = {
-  ...P_INTERACTIVO[1],
+  ...LO_QUE_QUEDA,
   lead: "¿Qué lugar estás dejando? Instalación interactiva en tiempo real, hecha en TouchDesigner: tu cuerpo se vuelve luz entre siete lugares de Pucón y, al tocar uno, lo ves como podría estar en 2036."
 };
 
 const ALL_PROJECTS = [
-  { section: 'Medios Interactivos', items: P_INTERACTIVO },
   { section: 'Touch­Designer', items: P_TOUCHDESIGNER },
+  { section: 'Medios Interactivos', items: P_INTERACTIVO },
   { section: 'Proyectos Audiovisuales', items: P_AUDIOVISUALES },
   { section: 'Stop Motion Digital', items: P_STOPMOTION },
   { section: 'Animación & Fantasía', items: P_ANIMACION },
